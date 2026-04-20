@@ -1,0 +1,7 @@
+.env
+config/gmail_credentials.json
+config/gmail_token.json
+data/*.db
+__pycache__/
+*.pyc
+.DS_Store
